@@ -1,0 +1,31 @@
+figure,outcome,group,term,source_table,published_estimate,published_se
+4,vote_han_change,Pooled,treatment,SI-3AB,0.122,0.031
+4,vote_han_change,Pooled,min_complier,SI-3AB,0.168,0.043
+4,vote_han_change,Pooled,full_complier,SI-3AB,0.280,0.073
+4,vote_han_change,Existing CT consumers,(Intercept),SI-3C,0.078,
+4,relative_thermo_change,Pooled,treatment,SI-3AB,0.805,0.226
+4,relative_thermo_change,Pooled,min_complier,SI-3AB,1.116,0.310
+4,relative_thermo_change,Pooled,full_complier,SI-3AB,1.880,0.521
+4,relative_thermo_change,Existing CT consumers,(Intercept),SI-3C,-0.102,
+4,prc_index_change,Pooled,treatment,SI-3AB,0.127,0.041
+4,prc_index_change,Pooled,min_complier,SI-3AB,0.176,0.056
+4,prc_index_change,Pooled,full_complier,SI-3AB,0.297,0.095
+4,prc_index_change,Existing CT consumers,(Intercept),SI-3C,0.101,
+6,vote_han_change,Pan-Blue,treatment,SI-7A,0.160,0.077
+6,vote_han_change,Pan-Blue,full_complier,SI-7A,0.348,0.168
+6,relative_thermo_change,Pan-Blue,treatment,SI-7A,1.431,0.471
+6,relative_thermo_change,Pan-Blue,full_complier,SI-7A,3.221,1.040
+6,prc_index_change,Pan-Blue,treatment,SI-7A,0.304,0.080
+6,prc_index_change,Pan-Blue,full_complier,SI-7A,0.684,0.173
+6,vote_han_change,Nonpartisan,treatment,SI-7B,0.192,0.052
+6,vote_han_change,Nonpartisan,full_complier,SI-7B,0.437,0.121
+6,relative_thermo_change,Nonpartisan,treatment,SI-7B,1.552,0.357
+6,relative_thermo_change,Nonpartisan,full_complier,SI-7B,3.587,0.806
+6,prc_index_change,Nonpartisan,treatment,SI-7B,0.277,0.063
+6,prc_index_change,Nonpartisan,full_complier,SI-7B,0.641,0.140
+6,vote_han_change,Pan-Green,treatment,SI-7C,-0.001,0.017
+6,vote_han_change,Pan-Green,full_complier,SI-7C,-0.002,0.041
+6,relative_thermo_change,Pan-Green,treatment,SI-7C,-0.787,0.309
+6,relative_thermo_change,Pan-Green,full_complier,SI-7C,-1.940,0.780
+6,prc_index_change,Pan-Green,treatment,SI-7C,-0.246,0.067
+6,prc_index_change,Pan-Green,full_complier,SI-7C,-0.606,0.163

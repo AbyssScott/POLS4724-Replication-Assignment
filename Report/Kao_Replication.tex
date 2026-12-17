@@ -1,0 +1,668 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\usepackage{setspace}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{fvextra}
+\fvset{breaklines=true,breakanywhere=true}
+\usepackage{needspace}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{2.1ex plus .6ex minus .2ex}{0.7ex plus .1ex}
+\titlespacing*{\subsection}{0pt}{3.5ex plus .4ex minus .1ex}{0.5ex plus .1ex}
+\widowpenalty=10000
+\clubpenalty=10000
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={A Replication and Extension of Kao (2026)},
+  pdfauthor={Xiang Lian (UNI: xl3684)},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{A Replication and Extension of Kao (2026)}
+\author{Xiang Lian (UNI: xl3684)}
+\date{POLS GU4724 \textbar{} Experimental Methods \textbar{} Fall 2026}
+
+\begin{document}
+\maketitle
+
+\setstretch{1.1}
+\vspace{-1.25em}
+
+Kao, Jay C. 2026. ``How the Pro-Beijing Media Influences Voters:
+Evidence from a Randomized Field Experiment.'' \emph{American Political
+Science Review} 120 (3): 795--814.\\
+\url{https://doi.org/10.1017/S0003055426101476}.
+
+\section{1. Research Question and Experimental
+Design}\label{research-question-and-experimental-design}
+
+Can sustained exposure to news from pro-Beijing media influence voters'
+political attitudes and voting behavior? Because voters tend to choose
+outlets that reflect their political views, observational studies
+struggle to distinguish media persuasion from self-selection.
+
+To address this identification problem, Kao (2026) conducted a
+randomized field experiment during Taiwan's 2020 presidential election.
+He examined whether regularly reading political news from the
+\emph{China Times} increased support for Kuomintang presidential
+candidate Han Kuo-yu and improved attitudes toward mainland China. He
+also examined whether treatment effects varied by political orientation.
+
+Four weeks before the election, Kao conducted a baseline survey of 2,077
+Taiwanese adults eligible to vote. The 195 regular \emph{China Times}
+readers were not randomly assigned, but Kao invited them to complete the
+follow-up survey to provide a benchmark for comparison. He divided the
+remaining 1,882 participants into three blocks by political orientation
+(pan-blue, pan-green, and nonpartisan). Within each block, he randomly
+assigned participants to a political news treatment group (50\%), an
+entertainment news placebo group (20\%), or a pure control group (30\%).
+Participants in the treatment and placebo groups received personalized
+links to political and entertainment news from the \emph{China Times},
+respectively. In the two weeks before the election, both groups received
+daily reading reminders and could earn a bonus by spending an average of
+at least three minutes a day on the site. The pure control group
+received no intervention.
+
+The day after the election, Kao conducted a follow-up survey to measure
+changes in three primary outcomes. (1) To measure electoral support for
+Han, he compared pre-election voting intentions with self-reported votes
+after the election, using a binary indicator of support for Han in both
+surveys. (2) Relative favorability was each respondent's rating of Han
+minus their rating of Tsai Ing-wen. (3) Kao measured attitudes toward
+mainland China using the Pro-PRC Index.
+
+Of the 1,882 randomly assigned participants, 861 completed the follow-up
+survey, an attrition rate of 54.25\%. Of these, 123 reported not voting,
+leaving 738 for the analysis of vote choice.
+
+\newpage
+
+\section{2. Replication and Results}\label{replication-and-results}
+
+I used Kao's public data and code to replicate Figures 4 and 6. Figure 4
+shows overall treatment effects on the three outcomes. Figure 6 compares
+these effects by political orientation.
+
+\begingroup
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{8pt}
+\setlength{\belowdisplayshortskip}{8pt}
+
+As preregistered, Kao pooled the placebo and pure control groups to
+increase power. He used OLS to estimate the ITT by regressing the change
+in each outcome on assignment to political news. \[
+\Delta Y_i = \alpha + \beta Z_i + \varepsilon_i.
+\] \endgroup
+
+\begingroup
+\setlength{\abovedisplayskip}{9pt}
+\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{9pt}
+\setlength{\belowdisplayshortskip}{8pt}
+
+For participants assigned to political news, Kao defined treatment
+receipt by average daily time on the site. Minimum compliance required
+at least one minute and full compliance at least three. Kao estimated
+the effect of treatment on the treated (TOT) by 2SLS, using random
+assignment \(Z_i\) as an instrument for treatment receipt \(D_i\). With
+one-sided noncompliance, the TOT is equivalent to the CACE. Under the
+exclusion restriction and other identifying assumptions, the estimator
+is \[
+\widehat{\mathrm{TOT}} = \widehat{\mathrm{CACE}} =
+\frac{\widehat{\mathrm{ITT}}}{\widehat{\mathrm{ITT}}_{D}}.
+\] \endgroup
+
+As Figure 4 shows, support for Han rose 12.20 percentage points more in
+the treatment group than in the pooled control group (SE~=~3.14
+percentage points). The ITTs were 0.805 for Han's favorability relative
+to Tsai's and 0.127 for the Pro-PRC Index. All three estimates were
+significantly positive.
+
+All three TOT estimates were higher under full compliance than under
+minimum compliance. Of the 738 respondents with voting data, 383 were
+assigned to political news. Of these, 278 (72.58\%) met the minimum
+threshold and 167 (43.60\%) met the full threshold. The 355 in the
+pooled control group were coded as not receiving the political news
+treatment (\(D_i = 0\)) under both definitions. Dividing the estimated
+ITT for electoral support by the difference in take-up rates between
+groups at each threshold yields TOT estimates of 16.80 and 27.97
+percentage points, respectively.
+
+Among regular \emph{China Times} readers, who were not randomly
+assigned, none of the three outcomes changed significantly between
+surveys.
+
+\begin{figure}[H]
+\centering
+\setcounter{figure}{3}
+\includegraphics[width=0.97\linewidth]{../Results/Figure 4.pdf}
+\caption{Replication of Kao’s (2026) ITT and TOT Estimates.}
+\end{figure}
+
+\newpage
+
+Figure 6 shows that assignment to the political news group increased
+electoral support for Han primarily among pan-blue voters and
+nonpartisans. The estimated ITTs were 16.01 percentage points for
+pan-blue voters and 19.21 for nonpartisans. For pan-green voters, the
+estimate was close to zero (\(-0.08\) percentage points). For the other
+two outcomes, even the direction of the ITT varied by political
+orientation. The ITT estimates for Han's relative favorability and the
+Pro-PRC Index were both positive among pan-blue voters and nonpartisans.
+Among pan-green voters, both estimates were negative and statistically
+significant (\(-0.787\) and \(-0.246\), respectively). The TOT estimates
+under the full compliance threshold followed the same pattern.
+
+\begin{figure}[H]
+\centering
+\setcounter{figure}{5}
+\includegraphics[width=0.98\linewidth]{../Results/Figure 6.pdf}
+\caption{Replication of Kao’s (2026) Treatment Effect Estimates by Political Orientation.}
+\end{figure}
+
+I checked my results against Tables SI-3 and SI-7 in Kao's supplementary
+material. All 30 point estimates and 27 HC2 robust standard errors
+matched the published values to three decimal places. Appendix Table~A1
+reports the estimates.
+
+\section{3. Motivation for the
+Extension}\label{motivation-for-the-extension}
+
+Kao (2026, p.~809) notes that four weeks before the election, 39.6\% of
+participants in the experiment were still undecided about whom to vote
+for. He suggests that this may help explain why the \emph{China Times}
+had such a large persuasive effect in this election. Figure 6 groups
+voters by political orientation, but even voters with clear political
+leanings may not have settled on a candidate. For example, Table~SI-8 in
+Kao's supplementary material shows that 30.34\% of pan-blue voters were
+still undecided at baseline.
+
+Therefore, I wanted to test whether assignment to the political news
+group led to a larger increase in electoral support for Han among voters
+who had yet to choose a candidate. For doing that, I classified
+respondents as decided or undecided based on their voting intentions at
+baseline and compared the ITTs for the two groups.
+
+\newpage
+
+\section{4. Extension: Methods and
+Results}\label{extension-methods-and-results}
+
+\subsection{4.1. Differential Attrition}\label{differential-attrition}
+
+Only 738 of the 1,882 randomly assigned participants had usable voting
+data. Before comparing ITTs for decided and undecided voters, I tested
+whether the effects of treatment assignment on follow-up rates and the
+availability of voting data varied by baseline vote intention.
+
+I distinguished between these rates because 123 respondents completed
+the follow-up survey but reported not voting. For both rates, the
+denominator is the number originally assigned to each group. The
+numerators are the number who completed the follow-up survey and the
+number with usable voting data, respectively.
+
+Overall, the follow-up rate was 46.44\% in the treatment group and
+45.06\% in the pooled control group, a difference of 1.38 percentage
+points (\(p = 0.548\)). Table~1 shows both rates by baseline vote
+intention. Appendix Table~A2 reports the group counts and the results of
+the statistical tests.
+
+\begingroup
+\setlength{\intextsep}{9pt}
+\begin{table}[H]
+\setlength{\abovecaptionskip}{1pt}
+\setlength{\belowcaptionskip}{6pt}
+\centering
+\caption{Follow-up Rates and Availability of Voting Data by Baseline Vote Intention}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Outcome & \shortstack[l]{Baseline vote\\intention} & Treatment (\%) & Control (\%) & \shortstack[r]{Difference\\(pp)} \\
+\midrule
+Follow-up rate & Decided & $50.18$ & $45.53$ & $4.64$ \\
+ & Undecided & $40.80$ & $44.32$ & $-3.52$ \\
+\addlinespace[3pt]
+Voting data availability & Decided & $45.23$ & $40.81$ & $4.42$ \\
+ & Undecided & $33.87$ & $32.97$ & $0.89$ \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize\textit{Note.} Differences are calculated before rounding and expressed in percentage points (treatment minus pooled control).
+\end{minipage}
+\end{table}
+\endgroup
+
+Although overall follow-up rates were similar, the treatment--control
+gap reversed direction across the two groups. Among decided voters, the
+follow-up rate was 4.64 percentage points higher in the treatment group
+than in the control group. Among undecided voters, it was 3.52
+percentage points lower.
+
+\begingroup
+\setlength{\abovedisplayskip}{9pt}
+\setlength{\belowdisplayskip}{9pt}
+\setlength{\abovedisplayshortskip}{9pt}
+\setlength{\belowdisplayshortskip}{9pt}
+
+To test whether these gaps differed by baseline vote intention, I
+estimated the following OLS model separately for each outcome using all
+1,882 participants and HC2 robust standard errors. \[
+R_i = \alpha + \beta Z_i + \gamma U_i + \delta (Z_i \times U_i) + \varepsilon_i.
+\] \endgroup
+
+In the first model, \(R_i\) indicates whether the participant completed
+the follow-up survey. In the second, it indicates whether usable voting
+data were available. \(Z_i\) indicates assignment to the political news
+group, and \(U_i\) indicates whether the participant was undecided at
+baseline. The interaction coefficient \(\delta\) measures the difference
+in treatment effects (undecided minus decided).
+
+The estimated interaction coefficients were \(-8.17\) percentage points
+(SE~=~4.68, \(p = 0.0813\)) for the follow-up rate and \(-3.53\)
+percentage points (SE~=~4.54, \(p = 0.4368\)) for the availability of
+voting data. The effect of assignment did not differ significantly
+between decided and undecided voters on either measure. Panels~A and~B
+of Appendix Table~A3 report the full regression results.
+
+\newpage
+
+\subsection{4.2. Heterogeneous Treatment
+Effects}\label{heterogeneous-treatment-effects}
+
+\begingroup
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{8pt}
+\setlength{\belowdisplayshortskip}{8pt}
+
+Of the 738 respondents with usable voting data, 489 had chosen a
+candidate at baseline and 249 were undecided. To test whether the ITT
+was larger for undecided voters, I reestimated the model in Section~4.1
+with the change in electoral support for Han as the outcome, again using
+HC2 robust standard errors. \[
+\Delta Y_i = \alpha + \beta Z_i + \gamma U_i + \delta (Z_i \times U_i) + \varepsilon_i.
+\] \endgroup
+
+The ITT is \(\beta\) for decided voters and \(\beta + \delta\) for
+undecided voters. The interaction coefficient \(\delta\) therefore
+measures the difference in ITTs (undecided minus decided).
+
+Appendix Table~A4 reports an estimated ITT of 7.15 percentage points for
+decided voters and 23.38 for undecided voters. The estimated ITT was
+16.23 percentage points larger for undecided voters (SE~=~6.74,
+\(p = 0.0163\)). Panel~C of Appendix Table~A3 presents the full
+regression results.
+
+Among respondents with usable voting data, the estimated ITT was larger
+for undecided voters, as I expected.
+
+\Needspace{5\baselineskip}
+
+\subsection{4.3. Adjustment for Political
+Predispositions}\label{adjustment-for-political-predispositions}
+
+Figure 6 shows that nonpartisans had the largest estimated ITT on
+electoral support for Han. In the vote choice sample, they accounted for
+63.45\% of undecided voters but only 25.36\% of decided voters (Appendix
+Table~A5, Panel~A). This difference in political composition could
+partly explain the gap in ITTs.
+
+To test this explanation, I first estimated separate ITTs for decided
+and undecided voters within each of the three blocks (pan-blue,
+pan-green, and nonpartisan). I then averaged the within-block
+differences in ITTs, weighting each block by its share of the original
+randomized sample. This allowed me to compare the two groups' ITTs while
+holding political composition constant (Appendix Table~A5, Panel~B).
+
+\[
+\widehat{\delta}_{\mathrm{std}} =
+\sum_{b=1}^{3} \frac{N_b}{N}
+\left(\widehat{\mathrm{ITT}}_{b,1} - \widehat{\mathrm{ITT}}_{b,0}\right).
+\]
+
+Here, \(N_b\) is the number of participants randomly assigned within
+block \(b\), \(N = 1{,}882\), and the subscripts 1 and 0 denote
+undecided and decided voters, respectively.
+
+After adjustment, the gap narrowed only slightly, from 16.23 to 15.09
+percentage points (SE~=~6.09, \(p = 0.0135\)). This suggests that
+differences in political composition do not fully explain the larger
+estimated effect among undecided voters.
+
+\newpage
+
+\subsection{4.4. Robustness Check}\label{robustness-check}
+
+A ceiling effect could also explain the gap. Of the 489 decided voters,
+139 intended to vote for Han at baseline. Their support indicator could
+only stay at 1 or fall to 0 after the election, whereas all undecided
+voters started at 0.
+
+To test whether this constraint mattered, I excluded those 139 voters
+and reestimated the model in Section~4.2 with the remaining 599. The
+decided group now included only the 350 who had planned to vote for Tsai
+Ing-wen or James Soong. Panel~D of Appendix Table~A3 shows that the ITT
+was still 17.88 percentage points larger for undecided voters
+(SE~=~6.78, \(p = 0.0085\)). A ceiling effect alone therefore cannot
+explain the gap.
+
+Figure 7 shows the ITT gaps and 95\% confidence intervals for all three
+analyses. Appendix Table~A4 reports each group's ITT and the gap, with
+standard errors, confidence intervals, and \(p\)-values.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{../Results/Figure_7.pdf}
+\caption{Differences in ITTs Between Undecided and Decided Voters.}
+\end{figure}
+
+\section{5. Conclusion and Discussion}\label{conclusion-and-discussion}
+
+I replicated Kao's (2026) main findings. Support for Han rose more in
+the political news group than in the pooled control group, mainly among
+pan-blue voters and nonpartisans. In my extension, the ITT among
+respondents with voting data was 16.23 percentage points larger for
+undecided voters than for decided voters. Adjusting for political
+composition narrowed the gap only slightly. After I excluded voters who
+had planned to vote for Han, the ITT remained significantly larger for
+undecided voters.
+
+The ITT appears to vary both with voters' political orientation and with
+whether they had already chosen a candidate. This is consistent with
+Kao's (2026) suggestion that the \emph{China Times} may have been
+especially persuasive in part because nearly four in ten participants
+were still undecided four weeks before the election.
+
+Voters' status as decided or undecided at baseline was not randomly
+assigned, so I cannot conclude that indecision itself made them easier
+to persuade. Despite similar follow-up rates in the treatment and
+control groups, attrition may have left one group with a higher share of
+voters receptive to political news. I therefore cannot rule out
+selection bias when comparing treatment effects for decided and
+undecided voters.
+
+\newpage
+
+\section{Appendix A. Additional
+Results}\label{appendix-a.-additional-results}
+
+\setcounter{table}{0}
+\setlength{\intextsep}{8pt}
+\renewcommand{\thetable}{A\arabic{table}}
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{1pt}
+\setlength{\belowcaptionskip}{8pt}
+\centering
+\caption{Replication Results for Figures 4 and 6}
+\small
+\renewcommand{\arraystretch}{1.16}
+\newcommand{\estse}[2]{$#1\;(#2)$}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{Panel A.}\quad Overall treatment effects and mean changes among regular readers (Figure 4)} \\
+\addlinespace[2pt]
+Outcome & ITT & \shortstack[r]{TOT\\(minimum)} & \shortstack[r]{TOT\\(full)} & \shortstack[r]{Regular readers\\(mean change)} \\
+\midrule
+Electoral support for Han & $12.20\;(3.14)$ & $16.80\;(4.32)$ & $27.97\;(7.25)$ & $7.79\;(6.07)$ \\
+\addlinespace[2pt]
+Relative favorability toward Han & $0.805\;(0.226)$ & $1.116\;(0.310)$ & $1.880\;(0.521)$ & $-0.102\;(0.401)$ \\
+\addlinespace[2pt]
+Pro-PRC Index & $0.127\;(0.041)$ & $0.176\;(0.056)$ & $0.297\;(0.095)$ & $0.101\;(0.060)$ \\
+\midrule
+\end{tabular*}
+\par
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l l r r r@{}}
+\multicolumn{5}{@{}l}{\textbf{Panel B.}\quad Treatment effects by political orientation (Figure 6)} \\
+\addlinespace[2pt]
+Outcome & \multicolumn{1}{l}{Political orientation} & $N$ & ITT & TOT (full) \\
+\midrule
+Electoral support for Han & \multicolumn{1}{l}{Pan-blue} & 218 & $16.01\;(7.68)$ & $34.78\;(16.78)$ \\
+\addlinespace[2pt]
+ & \multicolumn{1}{l}{Nonpartisan} & 282 & $19.21\;(5.20)$ & $43.74\;(12.09)$ \\
+\addlinespace[2pt]
+ & \multicolumn{1}{l}{Pan-green} & 238 & $-0.08\;(1.68)$ & $-0.21\;(4.09)$ \\
+\midrule
+Relative favorability toward Han & \multicolumn{1}{l}{Pan-blue} & 251 & $1.431\;(0.471)$ & $3.221\;(1.040)$ \\
+\addlinespace[2pt]
+ & \multicolumn{1}{l}{Nonpartisan} & 352 & $1.552\;(0.357)$ & $3.587\;(0.806)$ \\
+\addlinespace[2pt]
+ & \multicolumn{1}{l}{Pan-green} & 258 & $-0.787\;(0.309)$ & $-1.940\;(0.780)$ \\
+\midrule
+Pro-PRC Index & \multicolumn{1}{l}{Pan-blue} & 251 & $0.304\;(0.080)$ & $0.684\;(0.173)$ \\
+\addlinespace[2pt]
+ & \multicolumn{1}{l}{Nonpartisan} & 352 & $0.277\;(0.063)$ & $0.641\;(0.140)$ \\
+\addlinespace[2pt]
+ & \multicolumn{1}{l}{Pan-green} & 258 & $-0.246\;(0.067)$ & $-0.606\;(0.163)$ \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize\textit{Note.} Electoral support is measured in percentage points. The other two outcomes retain their original units. HC2 robust standard errors are in parentheses. Regular readers were not randomly assigned. Their column reports mean changes from baseline to follow-up, with standard errors calculated from the replication data.
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{1pt}
+\setlength{\belowcaptionskip}{6pt}
+\centering
+\caption{Follow-up Rates and Availability of Voting Data by Treatment Assignment}
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Sample & Treatment & Control & Difference & HC2 SE & 95\% CI & $p$ \\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{Panel A. Follow-up completed}} \\
+All & 437/941 & 424/941 & $1.38$ & $2.30$ & $[-3.12,\,5.89]$ & $0.5478$ \\
+Decided & 284/566 & 260/571 & $4.64$ & $2.96$ & $[-1.17,\,10.45]$ & $0.1174$ \\
+Undecided & 153/375 & 164/370 & $-3.52$ & $3.63$ & $[-10.64,\,3.59]$ & $0.3314$ \\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{Panel B. Voting data available}} \\
+All & 383/941 & 355/941 & $2.98$ & $2.25$ & $[-1.44,\,7.39]$ & $0.1864$ \\
+Decided & 256/566 & 233/571 & $4.42$ & $2.94$ & $[-1.34,\,10.19]$ & $0.1322$ \\
+Undecided & 127/375 & 122/370 & $0.89$ & $3.46$ & $[-5.90,\,7.69]$ & $0.7963$ \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize\textit{Note.} Numerators count participants who completed the follow-up survey (Panel A) or had usable voting data (Panel B). Denominators count all participants assigned to each group. Differences are in percentage points (treatment minus pooled control). Each row uses a separate regression, so the degrees of freedom differ from those in Table A3.
+\end{minipage}
+\end{table}
+
+\newpage
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{1pt}
+\setlength{\belowcaptionskip}{8pt}
+\centering
+\caption{Full Regression Results for the Extension}
+\small
+\renewcommand{\arraystretch}{1.42}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Term & Estimate & HC2 SE & $t$ & $p$ & 95\% CI \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{Panel A. Follow-up completed (Section 4.1)}} \\
+Intercept & $45.53$ & $2.09$ & $21.83$ & $<0.0001$ & $[41.44,\,49.63]$ \\
+Treatment assignment & $4.64$ & $2.96$ & $1.57$ & $0.1172$ & $[-1.17,\,10.45]$ \\
+Undecided at baseline & $-1.21$ & $3.32$ & $-0.36$ & $0.7158$ & $[-7.73,\,5.31]$ \\
+Assignment $\times$ Undecided & $-8.17$ & $4.68$ & $-1.74$ & $0.0813$ & $[-17.35,\,1.02]$ \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\footnotesize $N=1{,}882$\quad $R^2=0.0045$\quad Adjusted $R^2=0.0029$\quad $F(3,1878)=2.85$\enspace ($p=0.0364$)} \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{Panel B. Voting data available (Section 4.1)}} \\
+Intercept & $40.81$ & $2.06$ & $19.82$ & $<0.0001$ & $[36.77,\,44.84]$ \\
+Treatment assignment & $4.42$ & $2.94$ & $1.51$ & $0.1321$ & $[-1.33,\,10.18]$ \\
+Undecided at baseline & $-7.83$ & $3.20$ & $-2.45$ & $0.0144$ & $[-14.10,\,-1.56]$ \\
+Assignment $\times$ Undecided & $-3.53$ & $4.54$ & $-0.78$ & $0.4368$ & $[-12.43,\,5.37]$ \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\footnotesize $N=1{,}882$\quad $R^2=0.0105$\quad Adjusted $R^2=0.0089$\quad $F(3,1878)=6.70$\enspace ($p=0.0002$)} \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{Panel C. Change in electoral support for Han (Section 4.2)}} \\
+Intercept & $-1.29$ & $2.23$ & $-0.58$ & $0.5644$ & $[-5.67,\,3.10]$ \\
+Treatment assignment & $7.15$ & $3.10$ & $2.31$ & $0.0214$ & $[1.06,\,13.23]$ \\
+Undecided at baseline & $27.52$ & $4.58$ & $6.01$ & $<0.0001$ & $[18.53,\,36.51]$ \\
+Assignment $\times$ Undecided & $16.23$ & $6.74$ & $2.41$ & $0.0163$ & $[3.00,\,29.46]$ \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\footnotesize $N=738$\quad $R^2=0.1822$\quad Adjusted $R^2=0.1789$\quad $F(3,734)=41.58$\enspace ($p<0.0001$)} \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{Panel D. Change in support for Han, excluding baseline Han supporters (Section 4.4)}} \\
+Intercept & $7.14$ & $1.99$ & $3.58$ & $0.0004$ & $[3.23,\,11.06]$ \\
+Treatment assignment & $5.49$ & $3.17$ & $1.73$ & $0.0839$ & $[-0.74,\,11.73]$ \\
+Undecided at baseline & $19.09$ & $4.47$ & $4.27$ & $<0.0001$ & $[10.31,\,27.86]$ \\
+Assignment $\times$ Undecided & $17.88$ & $6.78$ & $2.64$ & $0.0085$ & $[4.58,\,31.19]$ \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\footnotesize $N=599$\quad $R^2=0.1493$\quad Adjusted $R^2=0.1450$\quad $F(3,595)=28.23$\enspace ($p<0.0001$)} \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize\textit{Note.} The intercepts in Panels A and B and their confidence intervals are expressed as percentages. All other coefficients and their confidence intervals, as well as all standard errors, are in percentage points. The reference group consists of voters in the pooled control group who had chosen a candidate at baseline. In Panels C and D, the coefficient on treatment assignment gives the ITT for decided voters. Adding the interaction coefficient gives the ITT for undecided voters.
+\end{minipage}
+\end{table}
+
+\newpage
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{1pt}
+\setlength{\belowcaptionskip}{6pt}
+\centering
+\caption{Treatment Effects by Baseline Vote Intention}
+\small
+\renewcommand{\arraystretch}{1.29}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Analysis & Contrast & $N$ & Estimate & HC2 SE & 95\% CI & $p$ \\
+\midrule
+Unadjusted & Decided & 489 & $7.15$ & $3.10$ & $[1.06,\,13.23]$ & $0.0214$ \\
+ & Undecided & 249 & $23.38$ & $5.99$ & $[11.63,\,35.13]$ & $0.0001$ \\
+ & Difference & 738 & $16.23$ & $6.74$ & $[3.00,\,29.46]$ & $0.0163$ \\
+\addlinespace[5pt]
+Standardized by political orientation & Decided & 489 & $7.73$ & $3.46$ & $[0.93,\,14.54]$ & $0.0259$ \\
+ & Undecided & 249 & $22.82$ & $5.01$ & $[12.99,\,32.65]$ & $<0.0001$ \\
+ & Difference & 738 & $15.09$ & $6.09$ & $[3.13,\,27.04]$ & $0.0135$ \\
+\addlinespace[5pt]
+Excluding baseline Han supporters & Decided & 350 & $5.49$ & $3.17$ & $[-0.74,\,11.73]$ & $0.0839$ \\
+ & Undecided & 249 & $23.38$ & $5.99$ & $[11.62,\,35.13]$ & $0.0001$ \\
+ & Difference & 599 & $17.88$ & $6.78$ & $[4.58,\,31.19]$ & $0.0085$ \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize\textit{Note.} Estimates are in percentage points. Each difference is the ITT for undecided voters minus the ITT for decided voters. All tests are two-sided.
+\end{minipage}
+\end{table}
+
+\vspace{1em}
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{1pt}
+\setlength{\belowcaptionskip}{8pt}
+\centering
+\caption{Political Composition and Standardization}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+\multicolumn{7}{@{}l}{\textbf{Panel A.} \quad Political composition of the randomized sample and the vote choice sample} \\
+\addlinespace[4pt]
+& \multicolumn{2}{c}{\makebox[0pt]{Randomized sample}} & \multicolumn{2}{c}{\makebox[0pt]{Decided voters}} & \multicolumn{2}{c}{\makebox[0pt]{Undecided voters}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Block & \makebox[2.4em][r]{$N_b$} & \makebox[4.4em][r]{Weight} & \makebox[2.4em][r]{$n$} & \makebox[4.4em][r]{Share} & \makebox[2.4em][r]{$n$} & \makebox[4.4em][r]{Share} \\
+\midrule
+Pan-Blue & 534 & 28.37\% & 159 & 32.52\% & 59 & 23.69\% \\
+Nonpartisan & 785 & 41.71\% & 124 & 25.36\% & 158 & 63.45\% \\
+Pan-Green & 563 & 29.91\% & 206 & 42.13\% & 32 & 12.85\% \\
+\midrule
+\end{tabular*}
+\par
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\multicolumn{6}{@{}l}{\textbf{Panel B.} \quad Within-block ITTs and contributions to the standardized difference} \\
+\addlinespace[4pt]
+Block & Decided ITT & Undecided ITT & Gap & HC2 SE of gap & Weighted gap \\
+\midrule
+Pan-Blue & $18.48$ & $24.65$ & $6.18$ & $14.52$ & $1.75$ \\
+Nonpartisan & $7.35$ & $30.77$ & $23.42$ & $9.50$ & $9.77$ \\
+Pan-Green & $-1.92$ & $10.00$ & $11.92$ & $7.01$ & $3.57$ \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize\textit{Note.} In Panel A, shares are calculated separately for decided and undecided voters with usable voting data. Panel B reports estimates in percentage points. Each weighted gap equals the within-block ITT difference (undecided minus decided) multiplied by the block’s share of the randomized sample. Summing the unrounded weighted gaps gives a standardized difference of 15.09 percentage points (SE~$=$~6.09).
+\end{minipage}
+\end{table}
+
+\end{document}
