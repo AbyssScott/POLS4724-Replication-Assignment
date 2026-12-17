@@ -143,7 +143,7 @@ $$
 
 As Figure 4 shows, support for Han rose 12.20 percentage points more in the treatment group than in the pooled control group (SE = 3.14 percentage points). The ITTs were 0.805 for Han’s favorability relative to Tsai’s and 0.127 for the Pro-PRC Index. All three estimates were significantly positive.
 
-All three TOT estimates were higher under full compliance than under minimum compliance. Of the 738 respondents with voting data, 383 were assigned to political news. Of these, 278 (72.58%) met the minimum threshold and 167 (43.60%) met the full threshold. The 355 in the pooled control group were coded as not receiving the political news treatment ($D_i = 0$) under both definitions. Dividing the estimated ITT for electoral support by the difference in take-up rates between groups at each threshold yields TOT estimates of 16.80 and 27.97 percentage points, respectively.
+All three TOT estimates were higher under full compliance than under minimum compliance. Consider electoral support for Han, for example. Of the 738 respondents with voting data, 383 were assigned to political news. Of these, 278 (72.58%) met the minimum threshold and 167 (43.60%) met the full threshold. The 355 in the pooled control group were coded as not receiving the political news treatment ($D_i = 0$) under both definitions. Dividing the estimated ITT for electoral support by the difference in take-up rates between groups at each threshold yields TOT estimates of 16.80 and 27.97 percentage points, respectively.
 
 Among regular *China Times* readers, who were not randomly assigned, none of the three outcomes changed significantly between surveys.
 
@@ -283,7 +283,7 @@ Figure 7 shows the ITT gaps and 95% confidence intervals for all three analyses.
 \begin{figure}[H]
 \centering
 \includegraphics[width=\linewidth]{../Results/Figure_7.pdf}
-\caption{Differences in ITTs Between Undecided and Decided Voters.}
+\caption{Differences in ITTs on Electoral Support for Han Between Undecided and Decided Voters.}
 \end{figure}
 
 # 5. Conclusion and Discussion
@@ -484,7 +484,7 @@ Term & Estimate & HC2 SE & $t$ & $p$ & 95\% CI \\
 \setlength{\abovecaptionskip}{1pt}
 \setlength{\belowcaptionskip}{6pt}
 \centering
-\caption{Treatment Effects by Baseline Vote Intention}
+\caption{Treatment Effects on Electoral Support for Han by Baseline Vote Intention}
 \small
 \renewcommand{\arraystretch}{1.29}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
@@ -535,6 +535,6 @@ Block & Decided ITT & Undecided ITT & Gap & HC2 SE of gap & Weighted gap \\
 \end{tabular*}
 \par\smallskip
 \begin{minipage}{\linewidth}
-\footnotesize\textit{Note.} In Panel A, shares are calculated separately for decided and undecided voters with usable voting data. Panel B reports estimates in percentage points. Each weighted gap equals the within-block ITT difference (undecided minus decided) multiplied by the block’s share of the randomized sample. Summing the unrounded weighted gaps gives a standardized difference of `r sprintf("%.2f", std_gap$estimate_pp)` percentage points (SE~$=$~`r sprintf("%.2f", std_gap$se_pp)`).
+\footnotesize\textit{Note.} In Panel A, shares are calculated separately for decided and undecided voters with usable voting data. Panel B reports estimates in percentage points. The outcome in Panel B is the change in electoral support for Han. Each weighted gap equals the within-block ITT difference (undecided minus decided) multiplied by the block’s share of the randomized sample. Summing the unrounded weighted gaps gives a standardized difference of `r sprintf("%.2f", std_gap$estimate_pp)` percentage points (SE~$=$~`r sprintf("%.2f", std_gap$se_pp)`).
 \end{minipage}
 \end{table}
