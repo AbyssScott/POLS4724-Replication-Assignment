@@ -198,9 +198,9 @@ under both definitions. Dividing the estimated ITT for electoral support
 by the difference in take-up rates between groups at each threshold
 yields TOT estimates of 16.80 and 27.97 percentage points, respectively.
 
-Among regular \emph{China Times} readers, who were not randomly
-assigned, none of the three outcomes changed significantly between
-surveys.
+For comparison, regular \emph{China Times} readers, who were not
+randomly assigned, showed no statistically significant change in any of
+the three outcomes between the two surveys.
 
 \begin{figure}[H]
 \centering
@@ -260,10 +260,15 @@ Results}\label{extension-methods-and-results}
 
 \subsection{4.1. Differential Attrition}\label{differential-attrition}
 
+\begingroup
+\setstretch{1.0}
+\setlength{\parskip}{4.5pt plus 0.5pt minus 0.7pt}
+
 Only 738 of the 1,882 randomly assigned participants had usable voting
-data. Before comparing ITTs for decided and undecided voters, I tested
-whether the effects of treatment assignment on follow-up rates and the
-availability of voting data varied by baseline vote intention.
+data. Before comparing the ITTs for decided and undecided voters, I
+first tested whether treatment assignment affected follow-up rates and
+the availability of voting data. I then examined whether these effects
+varied by baseline vote intention.
 
 I distinguished between these rates because 123 respondents completed
 the follow-up survey but reported not voting. For both rates, the
@@ -273,12 +278,19 @@ number with usable voting data, respectively.
 
 Overall, the follow-up rate was 46.44\% in the treatment group and
 45.06\% in the pooled control group, a difference of 1.38 percentage
-points (\(p = 0.548\)). Table~1 shows both rates by baseline vote
-intention. Appendix Table~A2 reports the group counts and the results of
-the statistical tests.
+points (\(p = 0.548\)). The corresponding rates of voting data
+availability were 40.70\% and 37.73\%, a difference of 2.98 percentage
+points (\(p = 0.186\)). Neither difference was statistically significant
+(Appendix Table~A2, first row of Panels~A and~B).
+
+These small overall differences could still mask differences across
+groups of voters. I therefore classified participants as decided or
+undecided based on their baseline vote intentions. Within each subgroup,
+I compared follow-up rates and the availability of voting data between
+the treatment and control groups (Table~1).
 
 \begingroup
-\setlength{\intextsep}{9pt}
+\setlength{\intextsep}{7pt}
 \begin{table}[H]
 \setlength{\abovecaptionskip}{1pt}
 \setlength{\belowcaptionskip}{6pt}
@@ -304,21 +316,21 @@ Voting data availability & Decided & $45.23$ & $40.81$ & $4.42$ \\
 \end{table}
 \endgroup
 
-Although overall follow-up rates were similar, the treatment--control
-gap reversed direction across the two groups. Among decided voters, the
-follow-up rate was 4.64 percentage points higher in the treatment group
-than in the control group. Among undecided voters, it was 3.52
-percentage points lower.
+As Table~1 shows, the treatment--control gap in follow-up rates reversed
+direction across the two groups. Among decided voters, the follow-up
+rate was 4.64 percentage points higher in the treatment group than in
+the control group. Among undecided voters, it was 3.52 percentage points
+lower.
 
 \begingroup
-\setlength{\abovedisplayskip}{9pt}
-\setlength{\belowdisplayskip}{9pt}
-\setlength{\abovedisplayshortskip}{9pt}
-\setlength{\belowdisplayshortskip}{9pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{6pt}
+\setlength{\belowdisplayshortskip}{6pt}
 
-To test whether these gaps differed by baseline vote intention, I
-estimated the following OLS model separately for each outcome using all
-1,882 participants and HC2 robust standard errors. \[
+To test whether these differences varied by baseline vote intention, I
+used data from all 1,882 participants to estimate the following OLS
+model separately for each measure, with HC2 robust standard errors. \[
 R_i = \alpha + \beta Z_i + \gamma U_i + \delta (Z_i \times U_i) + \varepsilon_i.
 \] \endgroup
 
@@ -336,28 +348,39 @@ voting data. The effect of assignment did not differ significantly
 between decided and undecided voters on either measure. Panels~A and~B
 of Appendix Table~A3 report the full regression results.
 
+\par\endgroup
+
 \newpage
 
 \subsection{4.2. Heterogeneous Treatment
 Effects}\label{heterogeneous-treatment-effects}
 
 \begingroup
-\setlength{\abovedisplayskip}{8pt}
-\setlength{\belowdisplayskip}{8pt}
-\setlength{\abovedisplayshortskip}{8pt}
-\setlength{\belowdisplayshortskip}{8pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{6pt}
+\setlength{\belowdisplayshortskip}{6pt}
 
 Of the 738 respondents with usable voting data, 489 had chosen a
-candidate at baseline and 249 were undecided. To test whether the ITT
-was larger for undecided voters, I reestimated the model in Section~4.1
-with the change in electoral support for Han as the outcome, again using
-HC2 robust standard errors. \[
+candidate at baseline and 249 were undecided. I expected the ITT on
+electoral support for Han to be larger among undecided voters. I tested
+the following hypotheses using a two-sided test. \[
+\begin{aligned}
+H_0 &: \mathrm{ITT}_{\text{undecided}} = \mathrm{ITT}_{\text{decided}},\\[6pt]
+H_A &: \mathrm{ITT}_{\text{undecided}} \neq \mathrm{ITT}_{\text{decided}}.
+\end{aligned}
+\]
+
+To test these hypotheses, I reestimated the model in Section~4.1 with
+the change in electoral support for Han as the outcome, again using HC2
+robust standard errors. \[
 \Delta Y_i = \alpha + \beta Z_i + \gamma U_i + \delta (Z_i \times U_i) + \varepsilon_i.
 \] \endgroup
 
 The ITT is \(\beta\) for decided voters and \(\beta + \delta\) for
 undecided voters. The interaction coefficient \(\delta\) therefore
-measures the difference in ITTs (undecided minus decided).
+measures the difference in ITTs (undecided minus decided). Testing the
+null hypothesis is thus equivalent to testing whether \(\delta = 0\).
 
 Appendix Table~A4 reports an estimated ITT of 7.15 percentage points for
 decided voters and 23.38 for undecided voters. The estimated ITT was
@@ -365,8 +388,9 @@ decided voters and 23.38 for undecided voters. The estimated ITT was
 \(p = 0.0163\)). Panel~C of Appendix Table~A3 presents the full
 regression results.
 
-Among respondents with usable voting data, the estimated ITT was larger
-for undecided voters, as I expected.
+I therefore reject the null hypothesis at the 5\% significance level.
+Consistent with my expectation, the estimated ITT was significantly
+larger among undecided voters than among decided voters.
 
 \Needspace{5\baselineskip}
 
@@ -445,9 +469,9 @@ Kao's (2026) suggestion that the \emph{China Times} may have been
 especially persuasive in part because nearly four in ten participants
 were still undecided four weeks before the election.
 
-Voters' status as decided or undecided at baseline was not randomly
-assigned, so I cannot conclude that indecision itself made them easier
-to persuade. Despite similar follow-up rates in the treatment and
+However, voters' status as decided or undecided at baseline was not
+randomly assigned, so I cannot conclude that indecision itself made them
+easier to persuade. Despite similar follow-up rates in the treatment and
 control groups, attrition may have left one group with a higher share of
 voters receptive to political news. I therefore cannot rule out
 selection bias when comparing treatment effects for decided and
@@ -519,6 +543,7 @@ Pro-PRC Index & \multicolumn{1}{l}{Pan-blue} & 251 & $0.304\;(0.080)$ & $0.684\;
 \setlength{\belowcaptionskip}{6pt}
 \centering
 \caption{Follow-up Rates and Availability of Voting Data by Treatment Assignment}
+\setlength{\tabcolsep}{3.5pt}
 \small
 \renewcommand{\arraystretch}{1.18}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
@@ -526,19 +551,19 @@ Pro-PRC Index & \multicolumn{1}{l}{Pan-blue} & 251 & $0.304\;(0.080)$ & $0.684\;
 Sample & Treatment & Control & Difference & HC2 SE & 95\% CI & $p$ \\
 \midrule
 \multicolumn{7}{@{}l}{\textbf{Panel A. Follow-up completed}} \\
-All & 437/941 & 424/941 & $1.38$ & $2.30$ & $[-3.12,\,5.89]$ & $0.5478$ \\
-Decided & 284/566 & 260/571 & $4.64$ & $2.96$ & $[-1.17,\,10.45]$ & $0.1174$ \\
-Undecided & 153/375 & 164/370 & $-3.52$ & $3.63$ & $[-10.64,\,3.59]$ & $0.3314$ \\
+All & 437/941 (46.44\%) & 424/941 (45.06\%) & $1.38$ & $2.30$ & $[-3.12,\,5.89]$ & $0.5478$ \\
+Decided & 284/566 (50.18\%) & 260/571 (45.53\%) & $4.64$ & $2.96$ & $[-1.17,\,10.45]$ & $0.1174$ \\
+Undecided & 153/375 (40.80\%) & 164/370 (44.32\%) & $-3.52$ & $3.63$ & $[-10.64,\,3.59]$ & $0.3314$ \\
 \midrule
 \multicolumn{7}{@{}l}{\textbf{Panel B. Voting data available}} \\
-All & 383/941 & 355/941 & $2.98$ & $2.25$ & $[-1.44,\,7.39]$ & $0.1864$ \\
-Decided & 256/566 & 233/571 & $4.42$ & $2.94$ & $[-1.34,\,10.19]$ & $0.1322$ \\
-Undecided & 127/375 & 122/370 & $0.89$ & $3.46$ & $[-5.90,\,7.69]$ & $0.7963$ \\
+All & 383/941 (40.70\%) & 355/941 (37.73\%) & $2.98$ & $2.25$ & $[-1.44,\,7.39]$ & $0.1864$ \\
+Decided & 256/566 (45.23\%) & 233/571 (40.81\%) & $4.42$ & $2.94$ & $[-1.34,\,10.19]$ & $0.1322$ \\
+Undecided & 127/375 (33.87\%) & 122/370 (32.97\%) & $0.89$ & $3.46$ & $[-5.90,\,7.69]$ & $0.7963$ \\
 \bottomrule
 \end{tabular*}
 \par\smallskip
 \begin{minipage}{\linewidth}
-\footnotesize\textit{Note.} Numerators count participants who completed the follow-up survey (Panel A) or had usable voting data (Panel B). Denominators count all participants assigned to each group. Differences are in percentage points (treatment minus pooled control). Each row uses a separate regression, so the degrees of freedom differ from those in Table A3.
+\footnotesize\textit{Note.} Numerators count participants who completed the follow-up survey (Panel A) or had usable voting data (Panel B). Denominators count all participants assigned to each group. Differences (treatment minus pooled control) are calculated before rounding and expressed in percentage points. Each row uses a separate regression, so the degrees of freedom differ from those in Table A3.
 \end{minipage}
 \end{table}
 
