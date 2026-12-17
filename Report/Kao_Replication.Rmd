@@ -171,7 +171,7 @@ I checked my results against Tables SI-3 and SI-7 in Kao’s supplementary mater
 
 Kao (2026, p. 809) notes that four weeks before the election, 39.6% of participants in the experiment were still undecided about whom to vote for. He suggests that this may help explain why the *China Times* had such a large persuasive effect in this election. Figure 6 groups voters by political orientation, but even voters with clear political leanings may not have settled on a candidate. For example, Table SI-8 in Kao’s supplementary material shows that 30.34% of pan-blue voters were still undecided at baseline.
 
-Therefore, I wanted to test whether assignment to the political news group led to a larger increase in electoral support for Han among voters who had yet to choose a candidate. For doing that, I classified respondents as decided or undecided based on their voting intentions at baseline and compared the ITTs for the two groups.
+Therefore, I wanted to test whether assignment to the political news group led to a larger increase in electoral support for Han among voters who had yet to choose a candidate. To do so, I classified respondents as decided or undecided based on their voting intentions at baseline and compared the ITTs for the two groups.
 
 \newpage
 
